@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Cambay:wght@400;700&display=swap');
+
+html {
+    color-scheme: dark;
+}
+
+body {
+    margin: 0;
+    font-family: 'Cambay', sans-serif;
+    font-size: 1.15rem;
+    line-height: 1.5;
+    text-align: center;
+    background-color: #333;
+    color: white;
+}
+
+main {
+    padding-top: 60px;
+}
+
+img,
+video {
+    max-width: 100%;
+}
+
+/*==================Student code 7 ===================*/
+header > img {
+    width:500px;
+}
+
+header{
+    background-image: url("images/header-bg.jpg") ;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size:cover ;
+    padding:60px 0;
+}
+
+.menu{
+    background-image:url("images/italian-flag-shadow.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size:cover ;
+    padding:100px 0;
+    color:black;
+}
+
+
+.choices{
+    background-color: white;
+    color: black;
+    display: inline-block;
+    margin: 20px;
+    padding:5px 30px;
+    width: 200px;
+    text-align:left;
+    border-radius:20px;
+    vertical-align: top;
+}
+
+.choices2{
+    background-color: white;
+    color: black;
+    display: inline-block;
+    margin: 20px;
+    padding:5px 30px;
+    width: 400px;
+    text-align:left;
+    border-radius:20px;
+    vertical-align: top;
+}
+
+.pizza{
+    background-color: white;
+    color: black;
+    display: inline-block;
+    margin: 30px;
+    padding:5px 30px;
+    width: 210px;
+    text-align:left;
+    border-radius:20px;
+    vertical-align: top;
+}
+
+ul{
+    list-style-type: circle;
+}
+
+
+section{
+    background-color:#231f20;
+    margin: 60px 0 0 0 ;
+    padding: 40px ;
+
+}
+
+#order-heading {
+    font-size:2.8rem;
+}
+
+section > div{
+    display: inline-block;
+    width: 30%
+
+}
+
+section > img{
+    width: 50%;
+}
+
+
+ol{
+    width: 210px;
+    margin: 0 auto;
+}
+
+ol > li{
+    text-align:left ;
+    margin: 15px 0;
+    list-style-position: inside;
+}
+
+footer{
+    background-color: black;
+    color: #999999;
+    margin:0 ;
+    padding:30px ;
+    font-weight: lighter;
+    font-size: 0.9rem;
+}
+
+
+
